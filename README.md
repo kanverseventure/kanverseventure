@@ -1,6 +1,6 @@
 ### Hi, I'm Kan Shao
 
-Independent product builder and founder of **Kanverse** (based in Singapore). I build multi-agent developer workspaces, instant-play web games, and native iOS & macOS apps.
+Independent product builder and founder of **Kanverse** (based in Singapore & Sydney). I build multi-agent developer workspaces, instant-play web games, and native iOS & macOS apps.
 
 #### What I'm Building
 
